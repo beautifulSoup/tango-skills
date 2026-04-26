@@ -10,7 +10,7 @@
     {
       "name": "tango-skills",
       "description": "Tango 的个人 Claude Code skill 集合（当前包含：report-assist）",
-      "source": ".",
+      "source": "./",
       "author": {
         "name": "tango",
         "email": "stdimdog@gmail.com"
