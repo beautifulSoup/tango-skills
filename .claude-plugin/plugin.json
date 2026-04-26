@@ -1,0 +1,9 @@
+{
+  "name": "tango-skills",
+  "version": "0.1.0",
+  "description": "Tango 的个人 Claude Code skill 集合",
+  "author": {
+    "name": "tango",
+    "email": "stdimdog@gmail.com"
+  }
+}
