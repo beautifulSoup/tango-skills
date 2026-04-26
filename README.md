@@ -42,11 +42,13 @@ skill：已写到 reports/daily/2026/04/2026-04-26.md
 把本仓库注册为 marketplace，一次拿到所有 skill：
 
 ```
-/plugin marketplace add git@github.com:beautifulSoup/tango-skills.git
-/plugin install tango-skills
+/plugin marketplace add https://github.com/beautifulSoup/tango-skills.git
+/plugin install tango-skills@tango-skills
 ```
 
 之后 Claude Code 会自动扫描 `skills/*/SKILL.md` 并按 `description` 字段触发。
+
+> 注：`/plugin marketplace add` 用 HTTPS URL，**不用 SSH 形式**（`git@github.com:...` 会被解析坏）。`/plugin install <plugin>@<marketplace>` 中两个名字都叫 `tango-skills` 是巧合，前者是 plugin 名、后者是 marketplace 名。
 
 ### 方式二：只安装某一个 skill
 
