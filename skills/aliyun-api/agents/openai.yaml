@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿里云 API"
+  short_description: "定位本地凭证并按需查询、调用阿里云官方 OpenAPI"
+  default_prompt: "使用 $aliyun-api 查询我的阿里云资源。"
